@@ -81,12 +81,7 @@
 4. Click any blog link opens a web window with blog content.  
 5. Clicking the links in the blog page opens new pages in new desktop browser windows.  
 6. Verify you can close floater by ESC, mouse click outside of the floater, or by clicking on “x” button.  
-7. Select a destination from the “Editor’s Picks” section (large box, top left) and move your mouse over it. Click the image then press the “Visit this location” button and confirm you log in at the correct location. Try several destinations.  
-8. Do the same for the “Featured Events”.  
-9. Do the same for the “Editors’ Picks”.  
-10. Do the same for the “Recently Added”.  
-11. Do the same for the “What’s Hot Now” section.  
-    
+7. Select a destination from the “Editor’s Picks” section (large box, top left) and move your mouse over it. Click the image then press the “Visit this location” button and confirm you log in at the correct location.    
 
 ####  **3.1.7 MotD Functionality** {#3.1.7-motd-functionality}
 
@@ -110,14 +105,14 @@
 
 ####  **3.4.5 My Inventory** {#3.4.5-my-inventory}
 
-1. Click the My Inventory icon on the left side toolbar  (looks like a suitcase)  
+1. Click the My Inventory icon on the toolbar  (looks like a suitcase)  
    1. **Verify** that the Inventory window is opened  
    2. **Verify** that the three tabs My Inventory, Recent and Worn are visible and when selected display the correct page  
 2. Click the ' \+ ' icon on the bottom of the panel  
-3. Select upload image and follow directions to upload the 2048x2048.png image from [BUG-230382](https://jira.secondlife.com/browse/BUG-230382)   
-   1. **Verify** you are correctly charged L$10  
+3. Select upload image and follow directions to upload this "1793x896 becomes 2048x512.png" image. ![1793x896 becomes 2048x512](https://github.com/user-attachments/assets/534faa10-204a-4344-8b58-0933f741eebc)
+   1. **Verify** you are correctly charged L$10 (or less if the account is premium)
    2. **Verify** that the image is uploaded and appears in the inventory  
-   3. **Verify** that the image can be opened and displays the size as "1024px x 1024px"
+   3. **Verify** that the image can be opened and displays the size as "2048px x 512px"
 
 
 ###  **3.5 Communication** {#3.5-communication}
