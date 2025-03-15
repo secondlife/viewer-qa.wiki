@@ -1,8 +1,4 @@
 
-**_In progress_**
-
-
-
 [3 Functional Testing](#3-functional-testing)
 
 [3.1 Logging In](#3.1-logging-in)
@@ -43,62 +39,28 @@
 8. Entering an invalid username and valid password then pressing the Log In button starts the login process then returns to the same screen with an error message.  
 9. Entering a valid username and valid password then pressing the Log In button logs you in as normal
 
-####  **3.1.2 Regular Login-Initial state** {#3.1.2-regular-login-initial-state}
-
-1. You can enter a username into the username field.  
-2. You can enter a password into the password field and the characters are replaced by asterisks.  
-3. When the username **or** password fields are empty, the Log In button is disabled.  
-4. When the username **or** password fields are NOT empty, the Log In button is enabled.  
-5. The Login location field and dropdown arrow are visible and the field says "My last location"  
-6. Resizing the login window causes the content to realign itself properly. If the login window is very small you may not see all the content \- the images won’t scale for example \- but that is acceptable.
 
 #### **3.1.3 Regular Login-My favorite places Log In** {#3.1.3-regular-login-my-favorite-places-log-in}
 
-1. The default state is now set to show favorites at the login page. This can still be turned off via preferences after Log In.  
+1. The login screen default state is now set to show a login location field and dropdown arrow. 
 2. The initial state after starting the viewer displays the label “My last location”.  
 3. Opening the menu reveals options for “My home” and any favorites you have set (you have to have logged in once to get these).  
 4. Selecting “My home” and logging in, takes you to your home region and location when you log in.  
-5. Selecting a favorite and logging in, takes you to the correct region and location.
 
-#### **3.1.4 Regular Login-Type a location Log In** {#3.1.4-regular-login-type-a-location-log-in}
+#### **3.1.4 Regular Login-Type a location Log In and My last location** {#3.1.4-regular-login-type-a-location-log-in}
 
-1. The initial state after starting the viewer displays a filled edit field.  
+1. The initial state after starting the viewer displays filled username and password fields.  
 2. With this default selected, the Login button is enabled  
-3. Entering a region name/location and logging in, takes you to that region and location (if that region allows you to teleport anywhere \- not always the case)
-
-#### **3.1.5 Regular Login-Grid Selector Combo** {#3.1.5-regular-login-grid-selector-combo}
-
-1. Open the preferences panel and from the Advanced tab, confirm that checking and unchecking “Show Grid Selection at login” does the correct thing.  
-2. Turn the grid selector on and verify:  
-   1. Changing the selection to the beta grid (Aditi) changes the contents of the web page and this now displays beta-grid specific content  
-   2. Log in to a region on the beta grid and verify you arrive at the correct region and location
+3. Entering a region name/location and logging in, takes you to that region and location \- eg. Morris/50/50 (if that region allows you to teleport anywhere \- not always the case)
+4. Relog
+5. The initial state of the location field will show the region name/location from the last session
+6. Selecting “My last location” and logging in, takes you to the location from the last session.
 
 #### **3.1.6 Login Page Web Content** {#3.1.6-login-page-web-content}
 
 1. Login web page loads.  
 2. It contains information about upcoming events, blogs, destinations, hot locations, grid status.  
-3. You are able to scroll/filter lists of events, blogs, destinations.  
-4. Click any blog link opens a web window with blog content.  
-5. Clicking the links in the blog page opens new pages in new desktop browser windows.  
-6. Verify you can close floater by ESC, mouse click outside of the floater, or by clicking on “x” button.  
-7. Select a destination from the “Editor’s Picks” section (large box, top left) and move your mouse over it. Click the image then press the “Visit this location” button and confirm you log in at the correct location.    
 
-####  **3.1.7 MotD Functionality** {#3.1.7-motd-functionality}
-
-1. Open the Viewer and log in  
-2. On the loading screen wait for the MoTD to appear and click the link  
-   * **Verify** that the link can be clicked and that it takes you to the correct webpage
-
-#### **3.1.8 SLurl Testing In Viewer** {#3.1.8-slurl-testing-in-viewer}
-
-1. In the viewer type into chat [http://secondlife.com/destinations?lang=en-US](http://secondlife.com/destinations?lang=en-US)  
-2. Click the link and confirm it load in the internal browser  
-   1. You may need to log in if you have not previously  
-3. A main destination should show on the page. **Click View this Destination.**    
-4. Press Teleport.  
-5. **Verify** place profile pops up with information about the destination  
-6. Press Teleport in this window  
-7. **Verify** you arrive at the destination
 
 ---
 
