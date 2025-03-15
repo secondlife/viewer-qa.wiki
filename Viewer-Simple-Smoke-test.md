@@ -1,28 +1,4 @@
 
-[3 Functional Testing](#3-functional-testing)
-
-[3.1 Logging In](#3.1-logging-in)
-
-[3.1.1 First Time Login](#3.1.1-first-time-login)
-
-[3.1.2 Regular Login-Initial state](#3.1.2-regular-login-initial-state)
-
-[3.1.3 Regular Login-My favorite places Log In](#3.1.3-regular-login-my-favorite-places-log-in)
-
-[3.1.4 Regular Login-Type a location Log In](#3.1.4-regular-login-type-a-location-log-in)
-
-[3.1.5 Regular Login-Grid Selector Combo](#3.1.5-regular-login-grid-selector-combo)
-
-[3.1.6 Login Page Web Content](#3.1.6-login-page-web-content)
-
-[3.1.7 MotD Functionality](#3.1.7-motd-functionality)
-
-[3.1.8SLurl Testing In Viewer](#3.1.8-slurl-testing-in-viewer)
-
-
-
-
-
 ## **3 Functional Testing** 	 {#3-functional-testing}
 
 ###  **3.1 Logging In** {#3.1-logging-in}
