@@ -1,9 +1,9 @@
 
-## **3 Functional Testing** 	 {#3-functional-testing}
+## 3 Functional Testing
 
-###  **3.1 Logging In** {#3.1-logging-in}
+###  3.1 Logging In
 
-####  **3.1.1 First Time Login** {#3.1.1-first-time-login}
+####  3.1.1 First Time Login
 
 1. Run the viewer with the following command line argument:  “--set FirstLoginThisInstall True”.  
 2. You can enter a username into the username field.  
@@ -16,14 +16,14 @@
 9. Entering a valid username and valid password then pressing the Log In button logs you in as normal
 
 
-#### **3.1.3 Regular Login-My favorite places Log In** {#3.1.3-regular-login-my-favorite-places-log-in}
+#### 3.1.3 Regular Login-My favorite places Log In
 
 1. The login screen default state is now set to show a login location field and dropdown arrow. 
 2. The initial state after starting the viewer displays the label “My last location”.  
 3. Opening the menu reveals options for “My home” and any favorites you have set (you have to have logged in once to get these).  
 4. Selecting “My home” and logging in, takes you to your home region and location when you log in.  
 
-#### **3.1.4 Regular Login-Type a location Log In and My last location** {#3.1.4-regular-login-type-a-location-log-in}
+#### 3.1.4 Regular Login-Type a location Log In and My last location
 
 1. The initial state after starting the viewer displays filled username and password fields.  
 2. With this default selected, the Login button is enabled  
@@ -32,7 +32,7 @@
 5. The initial state of the location field will show the region name/location from the last session
 6. Selecting “My last location” and logging in, takes you to the location from the last session.
 
-#### **3.1.6 Login Page Web Content** {#3.1.6-login-page-web-content}
+#### 3.1.6 Login Page Web Content
 
 1. Login web page loads.  
 2. It contains information about upcoming events, blogs, destinations, hot locations, grid status.  
@@ -41,7 +41,7 @@
 ---
 
 
-####  **3.4.5 My Inventory** {#3.4.5-my-inventory}
+####  3.4.5 My Inventory
 
 1. Click the My Inventory icon on the toolbar  (looks like a suitcase)  
    1. **Verify** that the Inventory window is opened  
@@ -55,7 +55,7 @@
 
 ### 3.5 Communication
 
-####  **3.5.1 Nearby Chat** {#3.5.1-nearby-chat}
+####  3.5.1 Nearby Chat
 
 1. User A & B: Chat with each other using the chat button at the bottom of the screen and nearby chat.  
    * **Verify** that the chat displays correctly in the Conversations floater and that it can also be seen in local chat to the left of the screen.  
@@ -77,7 +77,7 @@
         5. Biography  
         6. “View full profile” button.
 
-####  **3.5.2 IM Chat** {#3.5.2-im-chat}
+####  3.5.2 IM Chat
 
 1. User A: Right-click on User B: and select "IM" from the Menu.  
 2. User A: In the new IM window send a message to User B:  
@@ -112,7 +112,7 @@
             5. Biography  
             6. “View full profile” button.
 
-####  **3.5.3 Group Chat** {#3.5.3-group-chat}
+####  3.5.3 Group Chat
 
 1. User A: Click the Communicate Drop-down Menu from the top main toolbar and select Groups.  
    * User A: **Verify** that the Groups window appears  
@@ -145,7 +145,7 @@
 
          
 
-#### **3.5.4 Ad-hoc chat** {#3.5.4-ad-hoc-chat}
+#### 3.5.4 Ad-hoc chat
 
 1. Open Friends Tab in People panel (Ctrl+Shift+G).  
 2. Select 2+ users and press Enter button.  
@@ -182,21 +182,21 @@
    
 
 
-####  **3.5.5 Local Voice** {#3.5.5-local-voice}
+####  3.5.5 Local Voice
 
 1. User A: click on the Speak button and start talking  
    * User B: **Verify** you able to hear and respond to User A  
    * **Verify** : you see the speak indicator moving over avatar’s head and in Conversation floater \-\> Nearby chat.  
    * Verify : speak button in Conversation Pane is active.
 
-####  **3.5.6 Group Voice** {#3.5.6-group-voice}
+####  3.5.6 Group Voice
 
 1. Start Group chat , click on “Open voice connection” button in Message Pane in Conversation floater and then press “Speak” button.  
    * **Verify** that you are connected to the group call and can speak and be heard, and hear others.  
    * **Verify** : you see the speak indicator moving in Conversation floater \-\> Group chat.  
    * **Verify** : that the “Open voice connection” button has changed to “Close voice connection”.
 
-####  **3.5.7 IM Voice** {#3.5.7-im-voice}
+####  3.5.7 IM Voice
 
 1. User A: Right click on a User B and select IM, then click on “Open voice connection” (telephone icon) button in Messages Pane.  
    * User B: **Verify** you get a message asking if you would like to accept a call from User A.  
@@ -212,7 +212,7 @@
    * User A, **Verify:** you get a message at the top-right corner “\*Username\* has declined your call. You will now be reconnected to Nearby Voice Chat”  
    * User B, Verify: a new instant message floater has opened for user A.
 
-#### **3.5.8 Ad-hoc voice** {#3.5.8-ad-hoc-voice}
+#### 3.5.8 Ad-hoc voice
 
 1. Open Friends Tab in People panel (Ctrl+Shift+G).  
 2. Select 2+ users and press Enter button.  
@@ -223,13 +223,13 @@
 
 
 
-#### **3.5.11 Gestures and Sounds** {#3.5.11-gestures-and-sounds}
+#### 3.5.11 Gestures and Sounds
 
 1. FIRST \- Detach all Animation Override objects from your avatar  
 2. User A: Go to the Communicate top drop down and choose  Gestures- ensure that the gesture uses animation and sound  
    * User A & B: **Verify** that you both see the animation play and hear any accompanying sounds
 
-#### **3.5.12 Collapse/Expand elements in Conversation floater** {#3.5.12-collapse/expand-elements-in-conversation-floater}
+#### 3.5.12 Collapse/Expand elements in Conversation floater
 
 1. Toggle *Communicate \> Conversation* menu item to On  
 2. Click on “Collapse/Expand this list” button.  
