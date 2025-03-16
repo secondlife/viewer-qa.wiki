@@ -1,3 +1,5 @@
+## Setup
+The tests require 2 test accounts are available, and they are members of the same group - preferably a small group they can spam.
 
 ## 3 Functional Testing
 
@@ -47,11 +49,24 @@
    1. **Verify** that the Inventory window is opened  
    2. **Verify** that the three tabs My Inventory, Recent and Worn are visible and when selected display the correct page  
 2. Click the ' \+ ' icon on the bottom of the panel  
-3. Select upload image and follow directions to upload this "1793x896 becomes 2048x512.png" image. ![1793x896 becomes 2048x512](https://github.com/user-attachments/assets/534faa10-204a-4344-8b58-0933f741eebc)
+3. Select upload image and follow directions to upload this "1793x896 becomes 2048x512.png" image. <br><img src="https://github.com/user-attachments/assets/534faa10-204a-4344-8b58-0933f741eebc" alt="1793x896 becomes 2048x512" width="400" height="200"/>
    1. **Verify** you are correctly charged L$10 (or less if the account is premium)
    2. **Verify** that the image is uploaded and appears in the inventory  
    3. **Verify** that the image can be opened and displays the size as "2048px x 512px"
 
+####  3.4.6 Object rez and take
+
+1. Right-click the terrain and choose Build from the context menu.
+2. **Verify** the Build floater appears.
+3. Left-click on the terrain.
+4. **Verify a box is created on the terrain. (This assumes you are in a location where you are allowed to rez objects)
+5. Open the Inventory window with ctrl-i.
+6. Right-click the box and choose Take in the context menu.
+7. **Verify** the box disappeared from the world.
+8. **Verify** the box appeared in the Inventory world in the Objects folder and is called Object.
+9. Drag the Object from the Objects folder onto the terrain.
+10. **Verify** the box appears on the terrain.
+11. (Clean up) Right-click the box on the terrain and choose Delete in the context menu.
 
 ### 3.5 Communication
 
@@ -59,23 +74,10 @@
 
 1. User A & B: Chat with each other using the chat button at the bottom of the screen and nearby chat.  
    * **Verify** that the chat displays correctly in the Conversations floater and that it can also be seen in local chat to the left of the screen.  
-2. User A & B: Copy this string \- mélange visait à recréer entraîné façon 本項では主にオペラ作品について扱う "españolito" través alóctona Vårfrukyrkan i Skänninge är en lógico e a emoção à dedução został osadzony w więzieniu rozpoczęła praktykę lekarską Ausmaß der Rotfärbung geschützter На лаціне размаўляла На лаціне размаўляла.¶[http://www.google.com/](http://www.google.com/)  
+2. User A & B: Copy this string \- 👻🙂 mélange visait à recréer entraîné façon 本項では主にオペラ作品について扱う "españolito" través alóctona Vårfrukyrkan i Skänninge är en lógico e a emoção à dedução został osadzony w więzieniu rozpoczęła praktykę lekarską Ausmaß der Rotfärbung geschützter На лаціне размаўляла На лаціне размаўляла.¶[http://www.google.com/](http://www.google.com/)  
 3. Paste it into nearby chat and click send  
    * User A & B: **Verify** the text displays correctly, and the google link displays on a new line  
-4. Resize Conversation floater.  
-   * **Verify :** text field and text entry field resizes appropriately as you resize the floater.  
-5. Click on “Move conversation to a separate window “\>” button.  
-   * **Verify :** selected conversation moved to a separate window.  
-6. Click on “Bring it back” in messages pane to restore conversation.  
-   * **Verify :** conversation returned.  
-7. Hover mouse over any resident in Messages Pane and click on “i” icon.  
-   * **Verify** : the mini inspector looks the same as any other resident mini inspector and contains the following correct information:  
-     1. Resident name  
-        2. Title  
-        3. Profile picture  
-        4. Age  
-        5. Biography  
-        6. “View full profile” button.
+
 
 ####  3.5.2 IM Chat
 
@@ -88,62 +90,20 @@
    * **Verify** :user B received an offer.  
 5. User B : accept offer.  
    * Verify : prim moved to Inventory without crashing.  
-6. User A & B: Copy this string \- mélange visait à recréer entraîné façon 本項では主にオペラ作品について扱う "españolito" través alóctona Vårfrukyrkan i Skänninge är en lógico e a emoção à dedução został osadzony w więzieniu rozpoczęła praktykę lekarską Ausmaß der Rotfärbung geschützter На лаціне размаўляла На лаціне размаўляла.¶[http://www.google.com/](http://www.google.com/)  
+6. User A & B: Copy this string \- 👻🙂 mélange visait à recréer entraîné façon 本項では主にオペラ作品について扱う "españolito" través alóctona Vårfrukyrkan i Skänninge är en lógico e a emoção à dedução został osadzony w więzieniu rozpoczęła praktykę lekarską Ausmaß der Rotfärbung geschützter На лаціне размаўляла На лаціне размаўляла.¶[http://www.google.com/](http://www.google.com/)  
 7. Paste it into chat and click send  
    * User A & B: **Verify** the text displays correctly, and the google link displays on a new line  
-8. User A & B: If you are friends, click on the People Side Tray tab, click each others name and select remove, then select yes to the following dialog.  
-9. User A & B: Open your Inventory \> Calling Cards and remove any cards for each other if present.  
-10. User A: Right-click on User B: Select "Add Friend"  
-11. User B: Accept User A's Offer of Friendship.  
-12. User A & B: Open the People tab \> Friends List as well as Inventory \> Calling Cards  
-    * User A & B: **Verify** the other user appears online in both locations.  
-13. Resize Conversation floater.    
-    * **Verify :** text field and text entry field resizes appropriately as you resize the floater.  
-14. Click on “Move conversation to a separate window “\>” button.  
-    * **Verify :** selected conversation moved to a separate window.  
-15. Click on “Bring it back” in messages pane to restore conversation.  
-    * **Verify :** conversation returned.  
-16. Hover mouse over any resident in Messages Pane and click on “i” icon.  
-    * **Verify** : the mini inspector looks the same as any other resident mini inspector and contains the following correct information:  
-      1. Resident name  
-         2. Title  
-            3. Profile picture  
-            4. Age  
-            5. Biography  
-            6. “View full profile” button.
+
 
 ####  3.5.3 Group Chat
 
-1. User A: Click the Communicate Drop-down Menu from the top main toolbar and select Groups.  
-   * User A: **Verify** that the Groups window appears  
-2. User A: Click on the \+ and New Group... then name your group. Check the preferences for "Show in search" and "Anyone Can Join" then click Create Group.  
-   * User A: **Verify** that you see a dialog to verify the group will contain Moderate content, and click No.  
-   * User A: **Verify** that you see a dialog to verify you wish to spend L$100 to create the group, and click Yes.  
-3. User A: Right click on User B and invite to group  
-   * User B: **Verify** you get the invitation to the group and accept.  
-4. User A & B: Open a chat window with the group  
-5. User A & B: Chat with each other  
+1. User A & B: Open a chat window with a group  
+2. User A & B: Chat with each other  
    * User A & B: **Verify** chat is showing correctly in the IM window and that it is Docked above the groups chicklet on the right side of the screen  
-6. User A & B: Copy this string \- mélange visait à recréer entraîné façon 本項では主にオペラ作品について扱う "españolito" través alóctona Vårfrukyrkan i Skänninge är en lógico e a emoção à dedução został osadzony w więzieniu rozpoczęła praktykę lekarską Ausmaß der Rotfärbung geschützter На лаціне размаўляла На лаціне размаўляла.¶[http://www.google.com/](http://www.google.com/)  
-7. Paste it into chat and click send  
+6. User A & B: Copy this string \- 👻🙂 mélange visait à recréer entraîné façon 本項では主にオペラ作品について扱う "españolito" través alóctona Vårfrukyrkan i Skänninge är en lógico e a emoção à dedução został osadzony w więzieniu rozpoczęła praktykę lekarską Ausmaß der Rotfärbung geschützter На лаціне размаўляла На лаціне размаўляла.¶[http://www.google.com/](http://www.google.com/)  
+4. Paste it into chat and click send  
    * User A & B: **Verify** the text displays correctly, and the google link displays on a new line  
-8. Resize Conversation floater.    
-   * **Verify :** text field and text entry field resizes appropriately as you resize the floater.  
-9. Click on “Move conversation to a separate window “\>” button.  
-   * **Verify :** selected conversation moved to a separate window.  
-10. Click on “Bring it back” in messages pane to restore conversation.  
-    * **Verify :** conversation returned.  
-11. Hover mouse over any resident in the Conversation Pane.  
-    * Open mini-inspector.  
-      1. **Verify** : the mini inspector looks the same as any other resident mini inspector and contains the following correct information:  
-         1. Resident name  
-         2. Title  
-         3. Profile picture  
-         4. Age  
-         5. Biography  
-         6. “View full profile” button.
 
-         
 
 #### 3.5.4 Ad-hoc chat
 
@@ -151,95 +111,11 @@
 2. Select 2+ users and press Enter button.  
 * **Verify :** ad-hoc conversation started.  
 * **Verify :** chat is showing correctly in the Conversation floater.  
-3. User A : Copy this string \- mélange visait à recréer entraîné façon 本項では主にオペラ作品について扱う "españolito" través alóctona Vårfrukyrkan i Skänninge är en lógico e a emoção à dedução został osadzony w więzieniu rozpoczęła praktykę lekarską Ausmaß der Rotfärbung geschützter На лаціне размаўляла На лаціне размаўляла.¶[http://www.google.com/](http://www.google.com/)  
+3. User A : Copy this string \- 👻🙂 mélange visait à recréer entraîné façon 本項では主にオペラ作品について扱う "españolito" través alóctona Vårfrukyrkan i Skänninge är en lógico e a emoção à dedução został osadzony w więzieniu rozpoczęła praktykę lekarską Ausmaß der Rotfärbung geschützter На лаціне размаўляла На лаціне размаўляла.¶[http://www.google.com/](http://www.google.com/)  
 4. Paste it into chat and press Enter to send message.  
 * User A & B: **Verify** the text displays correctly, and the google link displays on a new line  
-5. Resize Conversation floater.    
-* **Verify :** text field and text entry field resizes appropriately as you resize the floater.  
-6. Click on “Move conversation to a separate window “\>” button.  
-* **Verify :** selected conversation moved to a separate window.  
-7. Click on “Bring it back” in messages pane to restore conversation.  
-* **Verify :** conversation returned.  
-8. Hover mouse over any resident in Messages Pane.  
-* Open mini-inspector.  
-  * **Verify** : the mini inspector looks the same as any other resident mini inspector and contains the following correct information:  
-    1. Resident name  
-    2. Title  
-    3. Profile picture  
-    4. Age  
-    5. Biography  
-    6. “View full profile” button.  
-9. Hover mouse over any resident in Conversation Pane.  
-   * Open mini-inspector.  
-   * **Verify** : the mini inspector looks the same as any other resident mini inspector and contains the following correct information:  
-     1. Resident name  
-     2. Title  
-     3. Profile picture  
-     4. Age  
-     5. Biography  
-     6. “View full profile” button.
-
-   
 
 
-####  3.5.5 Local Voice
+## Movement and Camera
 
-1. User A: click on the Speak button and start talking  
-   * User B: **Verify** you able to hear and respond to User A  
-   * **Verify** : you see the speak indicator moving over avatar’s head and in Conversation floater \-\> Nearby chat.  
-   * Verify : speak button in Conversation Pane is active.
-
-####  3.5.6 Group Voice
-
-1. Start Group chat , click on “Open voice connection” button in Message Pane in Conversation floater and then press “Speak” button.  
-   * **Verify** that you are connected to the group call and can speak and be heard, and hear others.  
-   * **Verify** : you see the speak indicator moving in Conversation floater \-\> Group chat.  
-   * **Verify** : that the “Open voice connection” button has changed to “Close voice connection”.
-
-####  3.5.7 IM Voice
-
-1. User A: Right click on a User B and select IM, then click on “Open voice connection” (telephone icon) button in Messages Pane.  
-   * User B: **Verify** you get a message asking if you would like to accept a call from User A.  
-2. User B: Click on “Answer” and begin the voice call.  
-   * **Verify** Users A & B  are able to talk and hear each other.  
-   * **Verify** : you see the speak indicator moving in Conversation floater \-\> IM   
-3. User B: Click on “Ignore”.  
-   * User A **Verify:** you see notification message: “Your call has ended. You will now be reconnected to Nearby Voice Chat”.  
-   * User B **Verify:** you see the same notification message.  
-4. Repeat step 1  
-   * User B: Verify you get a message asking if you would like to accept a call from User A.  
-5. User B: Click on “Open IM instead”.  
-   * User A, **Verify:** you get a message at the top-right corner “\*Username\* has declined your call. You will now be reconnected to Nearby Voice Chat”  
-   * User B, Verify: a new instant message floater has opened for user A.
-
-#### 3.5.8 Ad-hoc voice
-
-1. Open Friends Tab in People panel (Ctrl+Shift+G).  
-2. Select 2+ users and press Enter button.  
-3. Click on “Open voice connection” button.  
-   * **Verify** that you are connected to the group call and can speak and be heard, and hear others.  
-   * **Verify** : you see the speak indicator moving in Conversation floater \-\> Group chat.  
-   * **Verify** : that the “Open voice connection” button has changed to “Close voice connection”.
-
-
-
-#### 3.5.11 Gestures and Sounds
-
-1. FIRST \- Detach all Animation Override objects from your avatar  
-2. User A: Go to the Communicate top drop down and choose  Gestures- ensure that the gesture uses animation and sound  
-   * User A & B: **Verify** that you both see the animation play and hear any accompanying sounds
-
-#### 3.5.12 Collapse/Expand elements in Conversation floater
-
-1. Toggle *Communicate \> Conversation* menu item to On  
-2. Click on “Collapse/Expand this list” button.  
-   * **Verify:** List is collapsed.  
-3. Click on “Collapse/Expand this list” button.  
-   * **Verify:** List is expanded.  
-4. Click on “Collapse this pane” button.  
-   * **Verify:** messages pane collapsed.  
-5. Click on any conversation in conversation pane.  
-* **Verify:** messages pane expanded.
-
-
-
+## Attachments and Region Crossing
