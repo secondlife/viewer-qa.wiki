@@ -53,7 +53,7 @@
    3. **Verify** that the image can be opened and displays the size as "2048px x 512px"
 
 
-### 3.5 Communication {#3.5-communication}
+### 3.5 Communication
 
 ####  **3.5.1 Nearby Chat** {#3.5.1-nearby-chat}
 
