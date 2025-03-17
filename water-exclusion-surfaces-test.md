@@ -1,4 +1,4 @@
-Create an "water_exclusion_surface script" by adding the following script to a new script in your inventory.
+1. Create a "water_exclusion_surface script" by adding the following script to a new script in your Inventory.
 
 ~~~
 default
@@ -16,21 +16,19 @@ default
 }
 ~~~
 
-Make a water_exclusion_surface object by dragging the script from inventory onto a new prim. Take the prim to your inventory and name it water_exclusion_surface.
+2. Make a water_exclusion_surface object by dragging the script from inventory onto a new prim. Take the prim to your inventory and name it water_exclusion_surface.
+3. Rez the water_exclusion_surface prim onto a water surface.
+4. Look at the water from above and **verify** a hole is present that conforms to the shape of the object.
+* Eg. Check this above-the-water example with large cylinders at http://maps.secondlife.com/secondlife/Bug%20Island%202/143/101/24
 
-Rez the water_exclusion_surface prim onto a water surface.
+<img width="663" alt="water exclusion above" src="https://github.com/user-attachments/assets/e20ea323-057d-402a-a7b5-f14efc8de924" />
 
-Check the above-the-water example:
+5. Look at the water from below the surface and **verify** there is an unrefracted view to the sky or any other "above water" elements that conforms to the shape of the object.
+* Eg. Check this below-the-water example:
 
-Doesn't matter the water, if a hole is not present that conforms to the shape of the object per the above water attached screenshot fail this
-    
-![410886108-319899d7-1f4c-4f69-a07c-e7503529e1b6](https://github.com/user-attachments/assets/b39233dd-e298-4245-a383-4dfc4ae52595)
+<img width="756" alt="water exclusion below" src="https://github.com/user-attachments/assets/a0e8bab3-456c-46c5-b4a2-85b48c67062f" />
 
-Check below the water example:
 
-There should be an unrefracted view to the sky or any other "above water" elements as demonstrated in the "below water" example that conforms to the shape of the object.
-    
-![410886267-e443bbc1-70db-4f86-b534-ff0a5c45c316](https://github.com/user-attachments/assets/d61d7c3d-ef15-4f3a-99c1-53cd9b01bf3a)
 
 Attach a water_exclusion_surface object to your avatar.
 
