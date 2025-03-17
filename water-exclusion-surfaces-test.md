@@ -38,16 +38,13 @@ default
 * **Verify** the water_exclusion_surface object does not hide the water when attached to another avatar.
 3. Apply the water_exclusion_surface script to a rigged mesh.
 * **Verify** the water_exclusion_surface rigged mesh object does not hide the water.
-* Rigged water_exclusion_surface object should appear solid. Their color should be black, and their specular may be present. Rigged water_exclusion_surface object appearance is undefined behaviour - the point is they should not work as water_exclusion_surface object.
 4. Water_exclusion_surface object worn as a HUD
 * **Verify** it does not appear to affect rendering in any way, although it may block you clicking into the world.
-5. Mirror (reflective object) - The reflective object will not become invisible because its shininess is set to a texture.
-6. Shininess (specular) - If the specular Blinn Phong texture is not set to blank, the object will not be invisible.
+5. Add the Blank texture to the Shininess (specular) of an object then add the water_exclusion_surface script.
+* **Verify** the reflective object does not become water exclusion surface. 
+6. Mirror (Reflection probe) - a reflection probe can be made to also be a water_exclusion_surface object. A water_exclusion_surface object can be made into a Reflection probe, but it will lose its water_exclusion_surface object attribute.
+7. Transparency - Transparency is changed to 0% transparent and becomes a water_exclusion_surface object. Adding any transparency to a water_exclusion_surface object removes its invisiprim attribute.
+8. Glow - the glow parameter does not have any effect on a water_exclusion_surface object.
+9. PBR - If an object has a PBR material it will not change to a water_exclusion_surface object when the water_exclusion_surface script is applied.
 
-Mirror (Reflection probe) - a reflection probe can be made to also be a water_exclusion_surface object. A water_exclusion_surface object can be made into a Reflection probe, but it will lose its water_exclusion_surface object attribute.
-
-Transparency - Transparency is changed to 0% transparent and becomes a water_exclusion_surface object. Adding any transparency to a water_exclusion_surface object removes its invisiprim attribute.
-
-Glow - the glow parameter does not have any effect on a water_exclusion_surface object.
-
-PBR - If an object has a PBR material it will not change to a water_exclusion_surface object when the water_exclusion_surface script is applied.
+## Add test for setting Water Exclusion Surface via the UI.
