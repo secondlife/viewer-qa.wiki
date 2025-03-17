@@ -1,3 +1,4 @@
+## In-world water exclusion surface object.
 1. Create a "water_exclusion_surface script" by adding the following script to a new script in your Inventory.
 
 ~~~
@@ -23,30 +24,25 @@ default
 
 <img width="663" alt="water exclusion above" src="https://github.com/user-attachments/assets/e20ea323-057d-402a-a7b5-f14efc8de924" />
 
-5. Look at the water from below the surface and **verify** there is an unrefracted view to the sky or any other "above water" elements that conforms to the shape of the object.
+5. Verify the hole in the water is visible when Transparent Water is enabled and disabled. (in Preferences > Graphics > Advanced Settings)
+6. Enable Transparent Water in Preferences > Graphics > Advanced Settings. (water exclusion surfaces has no effect for the below surface view of non-transparent water)
+7. Look at the water from below the surface and **verify** there is an unrefracted view to the sky or any other "above water" elements that conforms to the shape of the object.
 * Eg. Check this below-the-water example:
 
 <img width="756" alt="water exclusion below" src="https://github.com/user-attachments/assets/a0e8bab3-456c-46c5-b4a2-85b48c67062f" />
 
-
-
-Attach a water_exclusion_surface object to your avatar.
-
-If the water_exclusion_surface object works against water, fail. water_exclusion_surface object should never work against water when attached.
-
-Watch another avatar wearing a water_exclusion_surface object.
-
-If the water_exclusion_surface object works against water, fail.
-
-If the rigged mesh water_exclusion_surface object works against water, fail. Rigged water_exclusion_surface object are not to be supported.
-
-Rigged water_exclusion_surface object should appear solid. Their color should be black, and their specular may be present. Rigged water_exclusion_surface object appearance is undefined behaviour - the point is they should not work as water_exclusion_surface object.
-
-HUD - Verify it does not appear to affect rendering in any way, although it will block you clicking into the world.
-
-Mirror (reflective object) - The reflective object will not become invisible because its shininess is set to a texture.
-
-Shininess (specular) - If the specular Blinn Phong texture is not set to blank, the object will not be invisible.
+## Negative tests
+1. Attach a water_exclusion_surface object to your avatar.
+* **Verify** the water_exclusion_surface object does not hide the water when attached.
+2. Watch another avatar wearing a water_exclusion_surface object.
+* **Verify** the water_exclusion_surface object does not hide the water when attached to another avatar.
+3. Apply the water_exclusion_surface script to a rigged mesh.
+* **Verify** the water_exclusion_surface rigged mesh object does not hide the water.
+* Rigged water_exclusion_surface object should appear solid. Their color should be black, and their specular may be present. Rigged water_exclusion_surface object appearance is undefined behaviour - the point is they should not work as water_exclusion_surface object.
+4. Water_exclusion_surface object worn as a HUD
+* **Verify** it does not appear to affect rendering in any way, although it will block you clicking into the world.
+5. Mirror (reflective object) - The reflective object will not become invisible because its shininess is set to a texture.
+6. Shininess (specular) - If the specular Blinn Phong texture is not set to blank, the object will not be invisible.
 
 Mirror (Reflection probe) - a reflection probe can be made to also be a water_exclusion_surface object. A water_exclusion_surface object can be made into a Reflection probe, but it will lose its water_exclusion_surface object attribute.
 
