@@ -40,7 +40,7 @@ default
 * **Verify** the water_exclusion_surface rigged mesh object does not hide the water.
 * Rigged water_exclusion_surface object should appear solid. Their color should be black, and their specular may be present. Rigged water_exclusion_surface object appearance is undefined behaviour - the point is they should not work as water_exclusion_surface object.
 4. Water_exclusion_surface object worn as a HUD
-* **Verify** it does not appear to affect rendering in any way, although it will block you clicking into the world.
+* **Verify** it does not appear to affect rendering in any way, although it may block you clicking into the world.
 5. Mirror (reflective object) - The reflective object will not become invisible because its shininess is set to a texture.
 6. Shininess (specular) - If the specular Blinn Phong texture is not set to blank, the object will not be invisible.
 
@@ -48,6 +48,6 @@ Mirror (Reflection probe) - a reflection probe can be made to also be a water_ex
 
 Transparency - Transparency is changed to 0% transparent and becomes a water_exclusion_surface object. Adding any transparency to a water_exclusion_surface object removes its invisiprim attribute.
 
-Glow - the glow parameter does not appear to have any effect on a water_exclusion_surface object.
+Glow - the glow parameter does not have any effect on a water_exclusion_surface object.
 
 PBR - If an object has a PBR material it will not change to a water_exclusion_surface object when the water_exclusion_surface script is applied.
