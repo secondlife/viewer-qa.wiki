@@ -47,4 +47,18 @@ default
 8. Glow - the glow parameter does not have any effect on a water_exclusion_surface object.
 9. PBR - If an object has a PBR material it will not change to a water_exclusion_surface object when the water_exclusion_surface script is applied.
 
-## Add test for setting Water Exclusion Surface via the UI.
+## Setting Water Exclusion Surface via the UI.
+
+1. Edit a box and open the Texture tab in the Build tools
+
+<img width="279" alt="Hide water" src="https://github.com/user-attachments/assets/5c3dd090-39c8-4d48-9829-bbdf05f3f139" />
+
+2. Check the "Hide water" checkbox.
+3. **Verify** a dialog pops up with text "Checking the hide water box will overwrite the texture, bumpiness, and shininess choices." and [Continue] [Cancel] buttons.
+4. Click Cancel and **verify** the box does not change.
+5. Click Continue and **verify** the box becomes transparent.
+
+* Uncheck the "Hide water" checkbox and **verify** that the box becomes visible and has the plywood texture.
+
+
+
