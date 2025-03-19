@@ -66,8 +66,9 @@ default
    * **Verify** it does not appear to affect rendering in any way, although it may block you clicking into the world.
 5. Add the Blank texture to the Shininess (specular) of an object then add the water_exclusion_surface script.
    * **Verify** the reflective object does not become water exclusion surface. 
-6. Mirror (Reflection probe) - a reflection probe can be made to also be a water_exclusion_surface object. A water_exclusion_surface object can be made into a Reflection probe, but it will lose its water_exclusion_surface object attribute.
-7. Transparency - Transparency is changed to 0% transparent and becomes a water_exclusion_surface object. Adding any transparency to a water_exclusion_surface object removes its invisiprim attribute.
-8. Glow - the glow parameter does not have any effect on a water_exclusion_surface object.
-9. PBR - If an object has a PBR material it will not change to a water_exclusion_surface object when the water_exclusion_surface script is applied.
-
+6. A Mirror (Reflection probe) can be made to also be a water_exclusion_surface object. 
+7. A water_exclusion_surface object can be made into a Reflection probe, but it will lose its water_exclusion_surface object attribute.
+8. Transparency is changed to 0% transparent when an object becomes a water_exclusion_surface object.
+9. Adding any transparency to a water_exclusion_surface object (via script) removes its invisiprim attribute.
+10. Glow - the glow parameter does not have any effect on a water_exclusion_surface object.
+11. PBR - If an object has a PBR material it will not change to a water_exclusion_surface object when the water_exclusion_surface script is applied.
