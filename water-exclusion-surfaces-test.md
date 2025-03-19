@@ -56,9 +56,10 @@ default
 2. Check the "Hide water" checkbox.
 3. **Verify** a dialog pops up with text "Checking the hide water box will overwrite the texture, bumpiness, and shininess choices." and [Continue] [Cancel] buttons.
 4. Click Cancel and **verify** the box does not change.
-5. Click Continue and **verify** the box becomes transparent.
-
-* Uncheck the "Hide water" checkbox and **verify** that the box becomes visible and has the plywood texture.
-
-
-
+5. Click Continue and **verify** the box becomes transparent and hides water.
+6. **Verify** all other controls in the Texture panel are disabled.
+7. Uncheck the "Hide water" checkbox and **verify** that the box becomes visible and has the plywood texture.
+8. Add a PBR Material to the box.
+9. **Verify** the "Hide water" checkbox is disabled until the PBR material is removed.
+10. Add media (in the Material dropdown) to a face of the box.
+11. **Verify** the "Hide water" checkbox is disabled until the media is removed.
