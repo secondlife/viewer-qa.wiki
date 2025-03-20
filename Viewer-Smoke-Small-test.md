@@ -30,7 +30,7 @@ The tests require 2 test accounts are available, and they are members of the sam
 1. The initial state after starting the viewer displays filled username and password fields.  
 2. With this default selected, the Login button is enabled  
 3. Entering a region name/location and logging in, takes you to that region and location \- eg. Morris/50/50 (if that region allows you to teleport anywhere \- not always the case)
-4. Relog
+4. Restart the viewer.
 5. The initial state of the location field will show the region name/location from the last session
 6. Selecting “My last location” and logging in, takes you to the location from the last session.
 
@@ -83,7 +83,7 @@ The tests require 2 test accounts are available, and they are members of the sam
 
 1. User A: Right-click on User B: and select "IM" from the Menu.  
 2. User A: In the new IM window send a message to User B:  
-   * User A & B: **Verify** chat is showing correctly in the IM window and that it is Docked above the user's chicklet on the right side of the screen  
+   * User A & B: **Verify** chat is showing correctly in the IM window.  
 3. User B: Reply to the Newly Received IM from User A:  
    * User A & B: **Verify** you both were able to exchange IM's and that all correct indicators for IM received were shown/heard.  
 4. User A : share prim to user B.  
@@ -109,56 +109,56 @@ The tests require 2 test accounts are available, and they are members of the sam
 
 1. Open Friends Tab in People panel (Ctrl+Shift+G).  
 2. Select 2+ users and press Enter button.  
-* **Verify :** ad-hoc conversation started.  
-* **Verify :** chat is showing correctly in the Conversation floater.  
+   * **Verify :** ad-hoc conversation started.  
+   * **Verify :** chat is showing correctly in the Conversation floater.  
 3. User A : Copy this string \- 👻🙂 mélange visait à recréer entraîné façon 本項では主にオペラ作品について扱う "españolito" través alóctona Vårfrukyrkan i Skänninge är en lógico e a emoção à dedução został osadzony w więzieniu rozpoczęła praktykę lekarską Ausmaß der Rotfärbung geschützter На лаціне размаўляла На лаціне размаўляла.¶[http://www.google.com/](http://www.google.com/)  
 4. Paste it into chat and press Enter to send message.  
-* User A & B: **Verify** the text displays correctly, and the google link displays on a new line  
+   * User A & B: **Verify** the text displays correctly, and the google link displays on a new line  
 
 
 ## 3.6 Movement and Camera
 ### 3.6.1 Flying
 1. Click the Walk/run/fly button on the bottom toolbar and select the Fly icon 
-* **Verify** you immediately begin flying
+   * **Verify** you immediately begin flying
 2. Move around the landscape using the keyboard arrows
-* **Verify** that your selections match the movement displayed on screen
+   * **Verify** that your selections match the movement displayed on screen
 3. Move around the landscape using the Movement Control directional pad on screen
-* **Verify** that your selections match the movement displayed on screen
+   * **Verify** that your selections match the movement displayed on screen
 
 ### 3.6.2 Walking
 1. Click the Walking mode button on the walk/run/fly floater
 2. Move around the landscape using the keyboard arrows
-* **Verify** that your selections match the movement displayed on screen
+   * **Verify** that your selections match the movement displayed on screen
 3. Move around the landscape using the directional pad on screen
-* **Verify** that your selections match the movement displayed on screen
+   * **Verify** that your selections match the movement displayed on screen
 
 
 ### 3.6.3 Running
 1. Click the Running mode button on the walk/run/fly floater. 
 2. Move around the landscape using the keyboard arrows
-* **Verify** that your selections match the movement displayed on screen and are the same as Walk but with a running animation and faster
+   * **Verify** that your selections match the movement displayed on screen and are the same as Walk but with a running animation and faster
 3. Move around the landscape using the directional pad on screen
-* **Verify** that your selections match the movement displayed on screen and are the same as Walk but with a running animation and faster
+   * **Verify** that your selections match the movement displayed on screen and are the same as Walk but with a running animation and faster
 
 ### 3.6.4 Camera controls
 1. Click the Camera Controls button and select in turn each of the preset camera modes
-* For each, **verify** that the camera moves to the expected location, and can be reset to the default position
+   * For each, **verify** that the camera moves to the expected location, and can be reset to the default position
 2. Move the camera view around the landscape using the Alt-arrows and Alt-Ctrl-arrows key combinations
-* **Verify** that your selections match the camera movement displayed on screen
+   * **Verify** that your selections match the camera movement displayed on screen
 3. Move the camera using the directional pad on screen
-* **Verify** that your selections match the camera movement displayed on screen
+   * **Verify** that your selections match the camera movement displayed on screen
 
 
 ## 3.8 Region Crossing & Teleports
 ### 3.8.1 Attachments and Region Boundaries
 1. Attach some attachments, party hats, popguns, wear the blob, anything else you can find to test with, cubes etc.
 2. Fly across several sim boundaries with your attachments on. Zig zag a lot
-* **Verify** that your attachments are there when you cross a border
+   * **Verify** that your attachments are there when you cross a border
 
 ## 3.8.2 Attachments and Teleporting
 1. Teleport from your location in your current Sim to another location in the same Sim
-* **Verify** you appear in the same Sim, and depending on P2P settings (on the Selected spot, The Parcels Landing Point, The Sims Centre, the nearest available parcel with P2P Enabled or if the sim is still using a Hub that you have arrived there).
-* If teleport is not allowed in the Sim, **verify** that a notification is received.
-2. Teleport 2 times to other Sims (Enter a name in the navigation bar's location field or Double Click on the Map Itself)
-* **Verify** you appear in the expected Sim, and depending on P2P settings (on the Selected spot, The Parcels Landing Point, the sim's centre, the nearest available parcel with point-to-point Enabled or if the sim is still using a Hub that you have arrived there)
-* **Verify** that your attachments are still attached on arrival, and that you can walk/fly after you arrive.
+   * **Verify** you appear in the same Sim, and depending on P2P settings (on the Selected spot, The Parcels Landing Point, The Sims Centre, the nearest available parcel with P2P Enabled or if the sim is still using a Hub that you have arrived there).
+   * If teleport is not allowed in the Sim, **verify** that a notification is received.
+2. Teleport 5 times to other Sims (Enter a name in the navigation bar's location field or Double Click on the Map Itself)
+   * **Verify** you appear in the expected Sim, and depending on P2P settings (on the Selected spot, The Parcels Landing Point, the sim's centre, the nearest available parcel with point-to-point Enabled or if the sim is still using a Hub that you have arrived there)
+   * **Verify** that your attachments are still attached on arrival, and that you can walk/fly after you arrive.
