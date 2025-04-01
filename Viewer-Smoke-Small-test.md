@@ -1,5 +1,5 @@
 ## Setup
-The tests require 2 test accounts are available, and they are members of the same group - preferably a small group they can spam.
+The tests require 3 test accounts are available, and that 2 accounts are members of the same group - preferably a small group they can spam.
 
 ## 3 Functional Testing
 
