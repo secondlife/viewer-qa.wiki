@@ -16,6 +16,8 @@ The following scripts and test cases cover each individual operational mode of t
 
 If testing an arbitrary combination of operational modes beyond what the GUI offers is desired, the parameters of the bitfield for calculation are located in lltoolpie.h under the MediaFirstClickTypes enum. As of writing there exists a total of ~127 possible unique/valid combinations, which is why testing each mode individually is considered the most efficient for a full functionality test.
 
+The basics of this test are built out at http://maps.secondlife.com/secondlife/Bug%20Island%202/254/86/23 for ease of testing.
+
 ### Scripts
 
 #### Script A
