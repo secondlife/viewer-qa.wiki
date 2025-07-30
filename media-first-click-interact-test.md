@@ -95,7 +95,7 @@ Starting with Cube A and Cube B, attach them both to your HUD and perform the te
 
 Ensure that debug setting `MediaFirstClickInteract` is set to `2`
 
-This test case requires two pairs of cubes, and the second pair must not be owned by your testing account. What owns them is not important, it can be a group or your second testing account.
+This test case requires two pairs of cubes, the first pair owned by your testing account, and the second pair must not be owned by your testing account. What owns them is not important, it can be a group or your second testing account.
 
 Perform the testing procedure on both sets of cubes.
 
