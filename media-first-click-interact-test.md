@@ -1,5 +1,10 @@
 # Test plan for PRIM_MEDIA_FIRST_CLICK_INTERACT
 
+
+| Version | Date | Who | Reason | Reviewed By |
+| :- | :- | :- | :- | :- |
+| 1.0|2025-08-05 |Dan Linden | Test submitted by DarlCat. Dan added Preferences and default value tests. | |
+
 ## Requirements
 
 - At least two accounts
@@ -75,7 +80,7 @@ These steps will be repeated for one or more pairs of cubes per test case to ens
 
 All test cases begin with at least two cubes rezzed, one containing Script A henceforth referred to as Cube A and one with Script B referred to as Cube B. The steps of some test cases may impact the condition of the cubes, so keeping a spare set rezzed or in inventory to rapidly duplicate should improve efficiency if testing cases in series.
 
-### Case 1 (MEDIA_FIRST_CLICK_NONE)
+### 1. (MEDIA_FIRST_CLICK_NONE)
 
 Ensure that debug setting `MediaFirstClickInteract` is set to `0`
 
@@ -83,7 +88,7 @@ Starting with Cube A and Cube B, perform the testing procedure on each.
 
 **Expected observations:** Both webpages do not react to hover events until clicked, both webpages do not react to clicks until clicked once to establish focus
 
-### Case 2 (MEDIA_FIRST_CLICK_HUD)
+### 2. (MEDIA_FIRST_CLICK_HUD)
 
 Ensure that debug setting `MediaFirstClickInteract` is set to `1`
 
@@ -91,7 +96,7 @@ Starting with Cube A and Cube B, attach them both to your HUD and perform the te
 
 **Expected observations:** The webpage on Cube A will react to mouse cursor hover events and clicks without needing a focus click, but the webpage on Cube B will not.
 
-### Case 3 (MEDIA_FIRST_CLICK_OWN)
+### 3. (MEDIA_FIRST_CLICK_OWN)
 
 Ensure that debug setting `MediaFirstClickInteract` is set to `2`
 
@@ -101,7 +106,7 @@ Perform the testing procedure on both sets of cubes.
 
 **Expected observations:** The webpage on Cube A will react to mouse cursor hover events and clicks without needing a focus click, but the webpage on Cube B will not. The other pair of cubes will react the same as your Cube B.
 
-### Case 4 (MEDIA_FIRST_CLICK_FRIEND)
+### 4. (MEDIA_FIRST_CLICK_FRIEND)
 
 Ensure that debug setting `MediaFirstClickInteract` is set to `4`
 
@@ -111,7 +116,7 @@ Perform the testing procedure on all cubes
 
 **Expected observations:** Cube A owned by a friended avatar will react to mouse cursor hover events and clicks without needing a focus click. All other cubes will not.
 
-### Case 5 (MEDIA_FIRST_CLICK_GROUP)
+### 5. (MEDIA_FIRST_CLICK_GROUP)
 
 Ensure that debug setting `MediaFirstClickInteract` is set to `8`
 
@@ -121,7 +126,7 @@ This test case requires two cubes, and the second cube must be deeded or set to 
 
 **Expected observations:** The cube owned by your primary account will not react to mouse cursor hover events and clicks without needing a focus click. The cube set to group will react to mouse cursor hover events and clicks without needing a focus click.
 
-### Case 6 (MEDIA_FIRST_CLICK_LAND)
+### 6. (MEDIA_FIRST_CLICK_LAND)
 
 Ensure that debug setting `MediaFirstClickInteract` is set to `16`
 
@@ -142,7 +147,7 @@ Note: This requires the avatar that is performing the tests to physically be in 
 4. Adjust the conditions of the cubes and parcel such that the parcel and cubes do not share an owner, or a group
     - The second account should see Cube A NOT react to mouse cursor hover events until clicked, and clicks WILL need a focus click before registering.
 
-### Case 7 (MEDIA_FIRST_CLICK_ANY) (optional)
+### 7. (MEDIA_FIRST_CLICK_ANY) (optional)
 
 Ensure that debug setting `MediaFirstClickInteract` is set to `32767`
 
@@ -151,7 +156,7 @@ Repeat test cases 1-6.
 1. Test case 1 should fail
 2. Test cases 2-6 should pass
 
-### Case 8 (MEDIA_FIRST_CLICK_BYPASS_MOAP_FLAG) (optional)
+### 8. (MEDIA_FIRST_CLICK_BYPASS_MOAP_FLAG) (optional)
 
 Ensure that debug setting `MediaFirstClickInteract` is set to `65535`
 
@@ -160,11 +165,11 @@ Repeat test cases 1-6, there is no pass/fail for this run.
 All cubes including B types should exhibit the same first-click interact behavior.
 
 
-### First-interact Preferences test
+### 9. First-interact Preferences test
 
 1. Open the Second Life Preferences to the Sound & Media tab.
 2. Open the Debug Settings and find MediaFirstClickInteract.
-3. In the Preferences choose the following settings for Media first interact and verify the MediaFirstClickInteract debug setting is set to the corresponding number:
+3. In the Preferences choose the following settings for Media first interact and **verify** the MediaFirstClickInteract debug setting is set to the corresponding number:
 
    * Disabled - 0
    * Worn HUDs only - 1
@@ -175,6 +180,7 @@ All cubes including B types should exhibit the same first-click interact behavio
    * Anyone's objects - 32767
    * All MOAP - 65535
 
-### First-interact default value:
-1. Open the debug setting MediaFirstClickInteract and press the Reset to default button. Verify the value is set to 31. 
-2. Verify Preferences > Sound & Media > Media first-interact is set to "Landowner objects"
+### 10. First-interact default value:
+1. Open the debug setting MediaFirstClickInteract and press the Reset to default button. **Verify** the value is set to 31. 
+2. **Verify** Preferences > Sound & Media > Media first-interact is set to "Landowner objects"
+
