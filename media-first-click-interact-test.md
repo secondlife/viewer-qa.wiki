@@ -158,3 +158,23 @@ Ensure that debug setting `MediaFirstClickInteract` is set to `65535`
 Repeat test cases 1-6, there is no pass/fail for this run.
 
 All cubes including B types should exhibit the same first-click interact behavior.
+
+
+### First-interact Preferences test
+
+1. Open the Second Life Preferences to the Sound & Media tab.
+2. Open the Debug Settings and find MediaFirstClickInteract.
+3. In the Preferences choose the following settings for Media first interact and verify the MediaFirstClickInteract debug setting is set to the corresponding number:
+
+   * Disabled - 0
+   * Worn HUDs only - 1
+   * Owned objects - 3
+   * Friends' objects - 7
+   * Group objects - 15
+   * Landowner objects - 31
+   * Anyone's objects - 32767
+   * All MOAP - 65535
+
+### First-interact default value:
+1. Open the debug setting MediaFirstClickInteract and press the Reset to default button. Verify the value is set to 31. 
+2. Verify Preferences > Sound & Media > Media first-interact is set to "Landowner objects"
