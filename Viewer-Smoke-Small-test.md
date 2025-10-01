@@ -48,7 +48,7 @@ The tests require 3 test accounts are available, and that 2 accounts are members
 
 1. Click the My Inventory icon on the toolbar  (looks like a suitcase)  
    1. **Verify** that the Inventory window is opened  
-   2. **Verify** that the three tabs My Inventory, Recent and Worn are visible and when selected display the correct page  
+   2. **Verify** that the four tabs My Inventory, Recent, Worn, and Favorites are visible and when selected display the correct page  
 2. Click the ' \+ ' icon on the top of the panel  
 3. Select upload image and follow directions to upload this "1793x896 becomes 2048x512.png" image. <br><img src="https://github.com/user-attachments/assets/534faa10-204a-4344-8b58-0933f741eebc" alt="1793x896 becomes 2048x512" width="400" height="200"/>
    1. **Verify** you are correctly charged L$10 (or less if the account is premium)
