@@ -7,7 +7,7 @@ The tests require 3 test accounts are available, and that 2 accounts are members
 
 ####  3.1.1 First Time Login
 
-1. Run the viewer with the following command line argument:  “--set FirstLoginThisInstall True”.  
+1. Run the viewer with the following command line argument:  “--set FirstLoginThisInstall True”.  (for Mac: open viewername.app --args --set FirstLoginThisInstall True)
 2. You can enter a username into the username field.  
 3. You can enter a password into the password field and the characters are replaced by dots.  
 4. When the username **or** password fields are empty, the Log In button is disabled.  
