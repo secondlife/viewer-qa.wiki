@@ -156,7 +156,7 @@ The tests require 3 test accounts are available, and that 2 accounts are members
 2. Fly across several sim boundaries with your attachments on. Zig zag a lot
    * **Verify** that your attachments are there when you cross a border
 
-## 3.8.2 Attachments and Teleporting
+### 3.8.2 Attachments and Teleporting
 1. Teleport from your location in your current Sim to another location in the same Sim
    * **Verify** you appear in the same Sim, and depending on P2P settings (on the Selected spot, The Parcels Landing Point, The Sims Centre, the nearest available parcel with P2P Enabled or if the sim is still using a Hub that you have arrived there).
    * If teleport is not allowed in the Sim, **verify** that a notification is received.
