@@ -15,7 +15,7 @@ The tests require 3 test accounts are available, and that 2 accounts are members
 6. Resizing the login window causes the content to realign itself properly. If the login window is very small you may not see all the content \- the images won’t scale for example \- but that is acceptable.  
 7. Entering a valid username and invalid password then pressing the Log In button starts the login process then returns to the same screen with an error message.  
 9. Entering a valid username and valid password then pressing the Log In button logs you in.
-
+10. Verify the Avatar Welcome Pack floater is open.
 
 #### 3.1.3 Regular Login-My favorite places Log In
 
