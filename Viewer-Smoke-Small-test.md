@@ -118,27 +118,27 @@ The tests require 3 test accounts are available, and that 2 accounts are members
 
 
 ## 3.6 Movement and Camera
-### Flying
-### 3.6.1.1. Click the Walk/run/fly button on the bottom toolbar and select the Fly icon 
+### 3.6.1 Flying
+#### 3.6.1.1. Click the Walk/run/fly button on the bottom toolbar and select the Fly icon 
    * **Verify** you immediately begin flying
-### 3.6.1.2. Move around the landscape using the keyboard arrows
+#### 3.6.1.2. Move around the landscape using the keyboard arrows
    * **Verify** that your selections match the movement displayed on screen
-### 3.6.1.3. Move around the landscape using the Movement Control directional pad on screen
-   * **Verify** that your selections match the movement displayed on screen
-
-### Walking
-### 3.6.2.1. Click the Walking mode button on the walk/run/fly floater
-### 3.6.2.2. Move around the landscape using the keyboard arrows
-   * **Verify** that your selections match the movement displayed on screen
-### 3.6.2.3. Move around the landscape using the directional pad on screen
+#### 3.6.1.3. Move around the landscape using the Movement Control directional pad on screen
    * **Verify** that your selections match the movement displayed on screen
 
+### 3.6.2 Walking
+#### 3.6.2.1. Click the Walking mode button on the walk/run/fly floater
+#### 3.6.2.2. Move around the landscape using the keyboard arrows
+   * **Verify** that your selections match the movement displayed on screen
+#### 3.6.2.3. Move around the landscape using the directional pad on screen
+   * **Verify** that your selections match the movement displayed on screen
 
-### Running
-### 3.6.3.1. Click the Running mode button on the walk/run/fly floater. 
-### 3.6.3.2. Move around the landscape using the keyboard arrows
+
+### 3.6.3 Running
+#### 3.6.3.1. Click the Running mode button on the walk/run/fly floater. 
+#### 3.6.3.2. Move around the landscape using the keyboard arrows
    * **Verify** that your selections match the movement displayed on screen and are the same as Walk but with a running animation and faster
-### 3.6.3.3. Move around the landscape using the directional pad on screen
+#### 3.6.3.3. Move around the landscape using the directional pad on screen
    * **Verify** that your selections match the movement displayed on screen and are the same as Walk but with a running animation and faster
 
 ### 3.6.4 Camera controls
